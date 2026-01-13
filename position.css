@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rye&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    place-content: center;
+    place-items: center;
+}
+.card-prf{
+    width: 950px;
+    height: 650px;
+    border-radius: 20px 20px 0px 0px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    position: relative;
+}
+.card-prf .bg-cv{
+    width: 100%;
+    height: 75%;
+    border-radius: 20px 20px 0px 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    background-image: url(https://i.pinimg.com/736x/2f/ba/a6/2fbaa60d87e0bab3ddb781b1c8a7f294.jpg);
+    
+}
+.card-prf .box-prf{
+    width: 98%;
+    height: auto;
+     position: absolute;
+    bottom: 5%;
+    left: 2%;
+   
+    display: flex;
+    gap: 18px;
+}
+.card-prf .box-prf .prf{
+    width: 180px;
+    height: 180px;
+    background-color: aquamarine;
+    border-radius: 50%;
+   position: relative;
+    
+}
+.card-prf .box-prf .prf img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid white;
+}
+.card-prf .box-prf .prf .icon{
+    width: 30px;
+    height: 30px;
+    background-color: rgba(219, 213, 213, 0.835);
+    border-radius: 50%;
+    padding: 6px 5px ;
+    position: absolute;
+    border: 1px solid white;
+    right: 8%;
+    bottom: 6%;
+}
+.card-prf .box-prf .txt{
+     font-family: "Roboto", sans-serif;
+     margin-top: 60px;
+     & h2{
+        font-size: 35px;
+     }
+     & p{
+        color: gray;
+        line-height: 30px;
+     }
+}
+
+.card-prf .box-prf .txt .fri{
+    margin-left: 10px;
+}
+.card-prf .box-prf .txt .fri img{
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid white;
+    margin-left: -10px;
+
+}
+.card-prf .box-prf .icon-more{
+    width: auto;
+    height: auto;
+    display: flex;
+    gap: 20px;
+    position: absolute;
+    right: 2%;
+    bottom: 5%;
+    & .btn-icon{
+        display: flex;
+        background-color: #0866FF;
+        height: 40px;
+        gap: 5px;
+        align-items: center;
+        padding: 9px 20px;
+        border-radius: 8px;
+        color: white;
+        font-weight: 500;
+    }
+    & .btn-icon:nth-child(2){
+        background-color: rgba(205, 196, 196, 0.816);
+        color: black;
+    }
+     & .btn-icon:nth-child(3){
+        background-color: rgba(205, 196, 196, 0.816);
+        color: black;
+    }
+}
